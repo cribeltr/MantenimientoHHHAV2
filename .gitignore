@@ -1,0 +1,5 @@
+# Artefactos derivados / dependencias
+node_modules/
+exports/          # XLSX exportados: son salida regenerable del programa
+*.log
+.DS_Store
