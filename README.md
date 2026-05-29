@@ -4,6 +4,14 @@ Sistema offline de un solo archivo para gestionar equipos biomédicos críticos:
 estado de cada equipo, ciclo correctivo, mantención preventiva por mes,
 pendientes y conciliación con el archivo maestro.
 
+> ## 🆕 Rediseño UX/UI — abre `rediseno/HHHA.html`
+> Hay un **programa nuevo, rediseñado de cero** en la carpeta **`rediseno/`**,
+> pensado a partir de tus 15 sesiones reales de uso (qué te traba, dónde dudas).
+> Conserva toda la lógica probada y tus datos. Ábrelo con doble clic e importa tu
+> respaldo. Las decisiones de diseño y las pantallas están en
+> [`rediseno/README.md`](rediseno/README.md). El programa anterior (`app.html`)
+> queda intacto como respaldo.
+
 ## Cómo se trabaja en este proyecto
 
 Las reglas de trabajo están en **`CLAUDE.md`** (en la raíz). Claude Code lo lee
